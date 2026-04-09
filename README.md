@@ -27,15 +27,9 @@
 
 ---
 
-## 📈 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=mrakhaf\&show_icons=true\&theme=tokyonight)
-
----
-
 ## 📫 Connect with Me
 
-* LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/mrakhaf)
+* LinkedIn: [mrakhaf](https://www.linkedin.com/in/mrakhaf)
 * Email: [muhammadrakhaf@gmail.com](mailto:muhammadrakhaf@gmail.com)
 
 ---
